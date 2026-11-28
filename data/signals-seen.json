@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T06:59:24.982Z",
-  "count": 2226,
+  "updatedAt": "2026-11-28T19:43:25.597Z",
+  "count": 2234,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -539,6 +539,7 @@
     "ghcommunity:weights:danielarum740-lab/deepseek-r1-distill-cloud-guard",
     "ghcommunity:weights:dhsakilkhan503-a11y/-virtual-card-usdt-qwen4-max-deepseek-v4-hybrid-routing",
     "ghcommunity:weights:ferrari4050/deepseek-cli-unlimited",
+    "ghcommunity:weights:guadalupemary48528-gif/coregold-usdt-vcc-deepseek-founder-hybrid-llm-stack-billing-guide",
     "ghcommunity:weights:hanxiao/DeepSeek-V4.1-Flash-1017-FP8-abliterated-4x-RTX-PRO-6000",
     "ghcommunity:weights:jackwener/DeepseekHarness-Android",
     "ghcommunity:weights:jailsonbronk21-sketch/deepseek-r1-failover-vcc",
@@ -617,6 +618,7 @@
     "gnews:china's-deepseek-hit-by-5-hour-ai-service-outage---nikkei-asia",
     "gnews:china's-minimax-completes-export-registration-for-open-source,-overseas-ai-model",
     "gnews:china's-open-ai-models-now-trail-the-us-frontier-by-just-seven-months---startup-",
+    "gnews:china's-zhihu-opens-content-api-to-deepseek,-pursuing-equity-stake-and-data-supp",
     "gnews:china-condemns-u.s.-ban-on-deepseek-a.i.-in-government-systems---the-new-york-ti",
     "gnews:china-criticizes-u.s.-ban-on-deepseek-a.i.-in-government-systems---the-new-york-",
     "gnews:china-defends-deepseek-after-u.s.-ban-of-its-ai-from-government-systems---nbc-ne",
@@ -807,6 +809,7 @@
     "gnews:deepseek-funding-round:-$16b-at-$74b-pre-money-[2026]---shattered.io",
     "gnews:deepseek-fundraising-frenzy-spawns-shadow-market---financial-times",
     "gnews:deepseek-fundraising-lifts-founder-liang’s-fortune-to-$55-billion---press-inside",
+    "gnews:deepseek-funds-human-control-tests-on-v4-pro---brief-ia",
     "gnews:deepseek-got-investment-tied-to-megaspeed-case,-report-says---fourweekmba",
     "gnews:deepseek-gpt-6-astra:-2-models-named-in-report-[2026]---shattered.io",
     "gnews:deepseek-gray-tests-\"consumption-quota\"-feature,-displaying-token-cost-per-conve",
@@ -1367,6 +1370,7 @@
     "gnewszh:harness:deepseek-harness-筹建官方插件市场与作者扶持计划，披露-154-万日活、约-3.5-万第三方插件---智源社区",
     "gnewszh:harness:deepseek-harness-装哪个-bot-插件？90%-的人第一步就选错了---53ai",
     "gnewszh:harness:deepseek-harness-配置全解：通用设置与agent预设实战---csdn",
+    "gnewszh:harness:deepseek-harness上手指南：从零配置到日常使用---csdn",
     "gnewszh:harness:deepseek-harness不可错过的12款神器！还有崔添翼推荐的---搜狐网",
     "gnewszh:harness:deepseek-harness不可错过的12款神器！还有崔添翼推荐的---新浪新闻",
     "gnewszh:harness:deepseek-harness不可错过的12款神器！还有崔添翼推荐的---新浪财经",
@@ -1837,6 +1841,7 @@
     "gnewszh:zh:deepseek算力不足提示限额使用-引免费模式可持续性疑虑---早晨报",
     "gnewszh:zh:deepseek算力不足提示限额使用-引免费模式可持续性疑虑---联合早报",
     "gnewszh:zh:deepseek组局-十万亿中国ai生态天团---中华网财经",
+    "gnewszh:zh:deepseek组局十万亿中国ai生态天团---21财经",
     "gnewszh:zh:deepseek获510亿融资，投资方公布：腾讯、宁德时代、京东、网易等---新浪网",
     "gnewszh:zh:deepseek获b轮投资---搜狐网",
     "gnewszh:zh:deepseek融资落地：9家券商出资95亿---手机新浪网",
@@ -1851,6 +1856,7 @@
     "gnewszh:zh:deepseek锁定至少800亿元融资，腾讯、宁德时代参与---新浪网",
     "gnewszh:zh:deepseek限额了---sohu",
     "gnewszh:zh:deepseek限额了！单次输入文字上限缩短至4万字-限制每日对话额度---广西新闻网",
+    "gnewszh:zh:deepseek首次限制c端用户免费额度-创始人梁文锋要会走向收费？---新浪网",
     "gnewszh:zh:deepseek，千亿融资新消息---21财经",
     "gnewszh:zh:deepseek，拟获千亿融资---搜狐",
     "gnewszh:zh:deepseek，拟获千亿融资---新浪新闻",
@@ -1910,6 +1916,7 @@
     "gnewszh:zh:从《天工开物》到“深度求索”的启示---人民日报",
     "gnewszh:zh:从宇树科技到winverse-ai，deepseek梁文锋的物理世界新棋局---panews",
     "gnewszh:zh:从这场乌镇对话，读懂构建ai开源生态关键词---中证网",
+    "gnewszh:zh:付费前夜-deepseek大佬圈都有谁？黄仁勋也去了---东方财富",
     "gnewszh:zh:付费前夜，deepseek大佬圈都有谁？黄仁勋也去了---sohu",
     "gnewszh:zh:仿佛刻意安排一般，中国深度求索（deepseek）于周六更新了其ai模型源自deepseek引发的市场震动---moomoo",
     "gnewszh:zh:众院两委员会调查报告对美企依赖中国ai模型发出警告---美国之音",
@@ -1974,6 +1981,7 @@
     "gnewszh:zh:曝deepseek或下场做机器人，梁文锋密集接触具身智能创业者_公司新闻_财经---证券之星",
     "gnewszh:zh:月之暗面发布k3模型首个重大升级-降低网络攻击能力---联合早报",
     "gnewszh:zh:本周，deepseek将向安理会通报---观察者网",
+    "gnewszh:zh:李开复称deepseek模型能力或落后美国前沿约一成，成本仅5%至10%---虎嗅网",
     "gnewszh:zh:杨幂的前老板，投了梁文锋---中华网财经",
     "gnewszh:zh:杭州深度求索人工智能基础技术研究有限公司3年增资15倍---东方财富",
     "gnewszh:zh:梁文锋一出手，deepseek就融了上千亿？---36kr",
@@ -2229,10 +2237,10 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-11-28T06:59:24.981Z",
-  "lastFreshCount": 120,
+  "lastSignalsRunAt": "2026-11-28T19:43:25.597Z",
+  "lastFreshCount": 109,
   "cornerErrors": [
-    "arxiv: This operation was aborted",
+    "cn-tech-media: no DeepSeek items in Chinese tech RSS",
     "x-timeline: firecrawl x scrape produced no posts"
   ]
 }
