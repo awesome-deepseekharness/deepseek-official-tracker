@@ -1,5 +1,13 @@
 # npm: @deepseek-ai/dsh
 
+## [2026-12-05] v0.2.3-alpha.4
+
+[Source](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.2.3-alpha.4)
+
+---
+
+---
+
 ## [2026-11-28] v0.2.3-alpha.3
 
 [Source](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.2.3-alpha.3)

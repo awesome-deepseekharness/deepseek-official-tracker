@@ -1,5 +1,15 @@
 # DeepSeek Official GitHub Releases & Tags
 
+## [2026-12-05] deepseek-ai/deepseek-harness release dsh-v0.2.3-alpha.4
+
+v0.2.3-alpha.4
+
+[Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4)
+
+---
+
+---
+
 ## [2026-12-01] deepseek-ai/dsh-libreoffice-kit release libreoffice-kit-v0.2.5
 
 LibreOffice Kit 0.2.5
