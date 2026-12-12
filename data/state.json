@@ -116,7 +116,8 @@
     "deepseek-ai/chat-demo|v0.1.4",
     "deepseek-ai/deepseek-harness|dsh-v0.2.3-alpha.3",
     "deepseek-ai/dsh-libreoffice-kit|libreoffice-kit-v0.2.5",
-    "deepseek-ai/deepseek-harness|dsh-v0.2.3-alpha.4"
+    "deepseek-ai/deepseek-harness|dsh-v0.2.3-alpha.4",
+    "deepseek-ai/deepseek-harness|dsh-v0.3.0-alpha.1"
   ],
   "npm": [
     "0.0.1-rc.1",
@@ -168,7 +169,8 @@
     "0.2.3-alpha.1",
     "0.2.3-alpha.2",
     "0.2.3-alpha.3",
-    "0.2.3-alpha.4"
+    "0.2.3-alpha.4",
+    "0.3.0-alpha.1"
   ],
   "huggingface": [
     "deepseek-ai/DeepSeek-V4-Pro-0813",
