@@ -1,5 +1,15 @@
 # DeepSeek API Change Log (mirror)
 
+## [2026-12-14] DeepSeek-V4.1-Flash-1214 Update 
+
+DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model. Performance–time Pareto improvement Compared with DeepSeek-V4.1-Flash-1017, the new model delivers substantial improvements across benchmarks: Terminal Bench 4.1: 61.1 Terminal Bench Science 0.1: 46.5 SWE-sweep: 13.1 OSWorld V2.1: 83.3* THU-ResearchMath: 65.7 Note: The coding agent scores for v4.1-fla
+
+[Source](https://api-docs.deepseek.com/updates#date-2026-12-14)
+
+---
+
+---
+
 ## [2026-11-13] Releasing the full suite of application APIs 
 
 In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file input and URL reading, with the tool calls and context assembly handled by the service. The deepseek-flash model supports the following in the Messages, Responses and Chat Completions APIs: Web search : with thinking disabled and the deepseek_

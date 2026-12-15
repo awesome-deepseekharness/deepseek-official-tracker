@@ -28,28 +28,28 @@
 
 **适合：** 关注 DeepSeek 最新消息和 Harness 桌面端的读者 · 追踪计费与弃用通知的 API 用户 · 关注模型权重的研究者 · 关注 CLI 发布与插件生态的开发者。
 
-## 🔥 最新 — deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.1 (2026-12-12)
+## 🔥 最新 — deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.2 (2026-12-14)
 
-**预发布 / 候选版** · [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.1](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1)
+**预发布 / 候选版** · [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2)
 
-v0.3.0-rc.1
+v0.3.0-rc.2
 
-- **Harness:** 2026-12-12 · [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.1](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1) · 预发布 / 候选版
-- **最近模型 / API 公告:** 2026-11-13 · [Releasing the full suite of application APIs](https://api-docs.deepseek.com/updates#date-2026-11-13)
+- **Harness:** 2026-12-14 · [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2) · 预发布 / 候选版
+- **最近模型 / API 公告:** 2026-12-14 · [DeepSeek-V4.1-Flash-1214 Update](https://api-docs.deepseek.com/updates#date-2026-12-14)
 - **完整官方记录:** [FEED.md](FEED.md) · [GitHub releases](releases.md) · [npm](npm.md)
 - **媒体、社区与疑似消息（非官方）:** [SIGNALS.md](SIGNALS.md) · [Insights](insights.md)
 
 <details>
 <summary>近期官方更新</summary>
 
+- **2026-12-14** [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2)
+- **2026-12-14** [v0.3.0-rc.2](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.2)
+- **2026-12-14** [DeepSeek-V4.1-Flash-1214 Update](https://api-docs.deepseek.com/updates#date-2026-12-14)
+- **2026-12-14** [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
 - **2026-12-12** [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.1](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1)
 - **2026-12-12** [v0.3.0-rc.1](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.1)
 - **2026-12-11** [deepseek-ai/deepseek-harness release dsh-v0.3.0-alpha.1](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1)
 - **2026-12-11** [v0.3.0-alpha.1](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-alpha.1)
-- **2026-12-05** [deepseek-ai/deepseek-harness release dsh-v0.2.3-alpha.4](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4)
-- **2026-12-05** [v0.2.3-alpha.4](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.2.3-alpha.4)
-- **2026-12-01** [deepseek-ai/dsh-libreoffice-kit release libreoffice-kit-v0.2.5](https://github.com/deepseek-ai/dsh-libreoffice-kit/releases/tag/libreoffice-kit-v0.2.5)
-- **2026-11-28** [deepseek-ai/deepseek-harness release dsh-v0.2.3-alpha.3](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3)
 </details>
 
 ## Harness 桌面端、版本发布与社区动态

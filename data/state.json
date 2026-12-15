@@ -24,7 +24,8 @@
     "2026-09-10|DeepSeek-V4.1-Flash Release ",
     "2026-10-17|Opening up the in-house search API ",
     "2026-10-17|DeepSeek-V4.1-Flash-1017 Update ",
-    "2026-11-13|Releasing the full suite of application APIs "
+    "2026-11-13|Releasing the full suite of application APIs ",
+    "2026-12-14|DeepSeek-V4.1-Flash-1214 Update "
   ],
   "news": [
     "news260813",
@@ -118,7 +119,8 @@
     "deepseek-ai/dsh-libreoffice-kit|libreoffice-kit-v0.2.5",
     "deepseek-ai/deepseek-harness|dsh-v0.2.3-alpha.4",
     "deepseek-ai/deepseek-harness|dsh-v0.3.0-alpha.1",
-    "deepseek-ai/deepseek-harness|dsh-v0.3.0-rc.1"
+    "deepseek-ai/deepseek-harness|dsh-v0.3.0-rc.1",
+    "deepseek-ai/deepseek-harness|dsh-v0.3.0-rc.2"
   ],
   "npm": [
     "0.0.1-rc.1",
@@ -172,7 +174,8 @@
     "0.2.3-alpha.3",
     "0.2.3-alpha.4",
     "0.3.0-alpha.1",
-    "0.3.0-rc.1"
+    "0.3.0-rc.1",
+    "0.3.0-rc.2"
   ],
   "huggingface": [
     "deepseek-ai/DeepSeek-V4-Pro-0813",
@@ -197,6 +200,7 @@
     "deepseek-ai/DeepSeek-V4-Pro-Base",
     "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
     "deepseek-ai/DeepSeek-V4.1-Flash",
-    "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214"
   ]
 }
