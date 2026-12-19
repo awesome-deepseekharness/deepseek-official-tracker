@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T16:44:21.322Z",
-  "count": 2969,
+  "updatedAt": "2026-12-19T21:00:10.307Z",
+  "count": 2974,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -792,6 +792,7 @@
     "gnews:all-deepseek-style-ai-players-are-exiting-the-market:-are-usage-quotas-not-the-e",
     "gnews:am-markets-need-to-know:-deepseek-backs-huawei-chips,-anthropic-ipo-risks,-and-m",
     "gnews:am-need-to-know:-neocloud-risks,-deepseek-ipo,-inflation-yips-and-more---seeking",
+    "gnews:amd-blog:-ryzen-ai-max+-pro-495-runs-deepseek-v4.1-flash-locally-with-192gb-unif",
     "gnews:america's-answer-to-deepseek-arrives---marketscreener.com",
     "gnews:anthropic’s-8.5%-drop-clouds-china’s-ai-ipo-pipeline---shattered.io",
     "gnews:artex-hackers-used-claude-code,-deepseek,-and-grok-in-attacks-targeting-south-ko",
@@ -2184,6 +2185,7 @@
     "gnewszh:harness:抢跑deepseek，硅谷华人把下一代agent-harness造出来了？---csdn博客",
     "gnewszh:harness:拆解deepseek-harness：给agent发一条消息后，到底发生了什么？---53ai",
     "gnewszh:harness:新浪网·---手机新浪网",
+    "gnewszh:harness:无限畅聊的deepseek，又回来了？---智东西",
     "gnewszh:harness:日活-154-万！deepseek-harness-插件市场要来了，扶持计划开放报名---csdn博客",
     "gnewszh:harness:日活用户154万！deepseek-harness最新披露→---大河财立方",
     "gnewszh:harness:昨夜，deepseek-harness首发新版本：14项更新，多模态能力拉满---36氪",
@@ -2318,6 +2320,7 @@
     "gnewszh:zh:deepseek再次出现大规模宕机-服务稳定性会影响冲刺ipo吗？---搜狐",
     "gnewszh:zh:deepseek创始人梁文锋称不追求利润最大化其经营思路很有特点|深度求索|融资|会议|愿景|首富---finance.sina.com.c",
     "gnewszh:zh:deepseek前端代码出现“额度耗尽”提示，开发者猜测将首次推出c端付费方案---凤凰网科技",
+    "gnewszh:zh:deepseek加码具身智能布局，理格万物获投资---jiemian.com",
     "gnewszh:zh:deepseek千亿融资创纪录-宁德腾讯联手押注算力---雪球",
     "gnewszh:zh:deepseek千亿融资创纪录，宁德腾讯联手押注算力---thepaper.cn",
     "gnewszh:zh:deepseek千亿融资完成工商变更_商业资讯---证券之星",
@@ -2345,6 +2348,7 @@
     "gnewszh:zh:deepseek多起机器人布局曝光---大河财立方",
     "gnewszh:zh:deepseek多起机器人布局曝光---新浪财经",
     "gnewszh:zh:deepseek多起机器人布局曝光---新浪财经_金融信息服务商",
+    "gnewszh:zh:deepseek多起机器人布局曝光，具身智能版图渐显---手机新浪网",
     "gnewszh:zh:deepseek大手笔融资1000亿，冲刺上市，国产ai\"弹药\"备足了记者讯-国产人工智能大模型公司deepseek（深度求索）迎来重磅消息",
     "gnewszh:zh:deepseek大规模招聘---finance.sina.com.cn",
     "gnewszh:zh:deepseek大规模招聘---新浪财经",
@@ -2888,6 +2892,7 @@
     "rumour:zh:deepseek联手华为共研下一代ai芯片-deepseek牵手华为昇腾950dt，国产ai算力迎来关键一役---搜狐网",
     "rumour:zh:deepseek迈向“super-agent时代“！英伟达押注下一代cpo技术！苹果携手阿里共创apple智能，云计算etf汇添富(1592",
     "rumour:zh:intellect-4-泄露：智能体循环、深度拨盘、deepseek-v4---orcarouter",
+    "rumour:zh:【每日互动】2500亿美元定锚中国ai？从deepseek上市传闻看算力链的“以量补效”预期差-12.11---雪球",
     "rumour:zh:【英伟达重金力捧！美版deepseek即将发布开源模型】获得英伟达8---凤凰网",
     "rumour:zh:上市传闻里的万亿估值-deepseek拟科创板ipo---观点网",
     "rumour:zh:从deepseek的ipo传闻，看全球ai基座大模型的资本化野望---qq-news",
@@ -2972,9 +2977,10 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-19T16:44:21.321Z",
-  "lastFreshCount": 101,
+  "lastSignalsRunAt": "2026-12-19T21:00:10.306Z",
+  "lastFreshCount": 98,
   "cornerErrors": [
+    "cn-tech-media: no DeepSeek items in Chinese tech RSS",
     "x-timeline: firecrawl scrape -> HTTP 410",
     "firecrawl-search: firecrawl search -> HTTP 410"
   ]
