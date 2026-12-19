@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T21:43:14.030Z",
-  "count": 2946,
+  "updatedAt": "2026-12-19T04:30:26.278Z",
+  "count": 2954,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -103,6 +103,7 @@
     "exa:community:https://v2.craw.skin/t/1251079",
     "exa:community:https://v2.craw.skin/t/1252795",
     "exa:community:https://v2.craw.skin/t/1254400",
+    "exa:community:https://v2.craw.skin/t/1264724",
     "exa:community:https://v2en.9l.nz/t/1264724",
     "exa:community:https://v2ex.com/t/1265322",
     "exa:community:https://v2ex.ih06.com/t/1252795",
@@ -246,6 +247,7 @@
     "exa:rumor:https://tech.ifeng.com/c/8xsknyJSKsB",
     "exa:rumor:https://tech.ifeng.com/c/8yh7Cvfbt4L",
     "exa:rumor:https://www.ai-club.cn/news-article/49886",
+    "exa:rumor:https://www.ai345.info/ai-radar/deepseek-next-model",
     "exa:rumor:https://www.ailou.cn/ai/5304.html",
     "exa:rumor:https://www.aitop100.cn/infomation/details/35155.html",
     "exa:rumor:https://www.bytenote.net/article/deepseek-v5-ascend-training-fact-rumor",
@@ -587,6 +589,7 @@
     "fcsearch:reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xcylhj/qwen_38_flash_next_129_gb_is_better_than_26_bpw/",
     "fcsearch:reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xdkvmi/how_i_tried_to_like_deepseekv41flash1017_only_to/",
     "fcsearch:reddit:https://www.reddit.com/r/LocalLLaMA/comments/1xurgj0/12_hour_unattended_evaluation_of_deepseek_41/",
+    "ghcommunity:next:Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI",
     "ghcommunity:next:Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2",
     "ghcommunity:next:CJYLZS/vllm-ascend-deepseek-v41-a2",
     "ghcommunity:next:CageEcho/xingce-travel-planner",
@@ -709,6 +712,7 @@
     "ghcommunity:weights:cv-superding/dsh-deepseek-web-login",
     "ghcommunity:weights:danielarum740-lab/deepseek-r1-distill-cloud-guard",
     "ghcommunity:weights:dhsakilkhan503-a11y/-virtual-card-usdt-qwen4-max-deepseek-v4-hybrid-routing",
+    "ghcommunity:weights:epcdiy/DeepSeek-Badminton3D",
     "ghcommunity:weights:ferrari4050/deepseek-cli-unlimited",
     "ghcommunity:weights:guadalupemary48528-gif/coregold-usdt-vcc-deepseek-founder-hybrid-llm-stack-billing-guide",
     "ghcommunity:weights:hanxiao/DeepSeek-V4.1-Flash-1017-FP8-abliterated-4x-RTX-PRO-6000",
@@ -1546,6 +1550,7 @@
     "gnews:minimax-unveils-ai-model-for-chinese-chips-as-domestic-computing-advances-follow",
     "gnews:minimax-valuation-plunges-80%,-deepseek-seeks-100b-yuan-financing:-who-will-back",
     "gnews:mistral-5-flash-preview-lands-one-point-behind-deepseek-in-independent-test-at-s",
+    "gnews:mistral-5.-nano-and-flash---mistral-ai",
     "gnews:moonshot-ai-and-deepseek-relied-outputs-from-openai's-astra-when-developing-thei",
     "gnews:moonshot-ai-eyes-hong-kong-ipo-in-early-2027-after-a-$50bn-valuation---euronews.",
     "gnews:moonshot-debuts-first-ai-upgrade-since-its-own-deepseek-moment---bloomberg",
@@ -1608,6 +1613,7 @@
     "gnews:retail’s-all-in-on-a-deepseek-repeat---sherwood-news",
     "gnews:rival.io-launches-graphx,-running-deepseek-v4-flash-on-just-8-nvidia-l4-gpus---h",
     "gnews:roundup:-nonprofit-money-trail-/-$5.5b-energy-deal-/-us-vs.-deepseek---baton-rou",
+    "gnews:run-deepseek-v4.1-flash-on-amd-ryzen™-ai-max-pro-400-series-agentic-pcs---amd",
     "gnews:sage-s2.1-flash-vs-deepseek-v4.1-flash:-one-shared-table---orcarouter",
     "gnews:sarvam-prices-its-own-model-below-deepseek-in-new-token-factory---forbes",
     "gnews:sarvam-sells-deepseek-on-its-token-factory-and-indian-users-are-furious---startu",
@@ -2938,6 +2944,8 @@
     "v2ex:1264723",
     "v2ex:1264800",
     "v2ex:1265602",
+    "v2ex:1265677",
+    "v2ex:1265810",
     "x:2083084415157022911",
     "x:2087864585504305397",
     "x:2087887408440164663",
@@ -2949,9 +2957,10 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-18T21:43:14.030Z",
-  "lastFreshCount": 107,
+  "lastSignalsRunAt": "2026-12-19T04:30:26.278Z",
+  "lastFreshCount": 101,
   "cornerErrors": [
+    "arxiv: HTTP 429",
     "x-timeline: firecrawl scrape -> HTTP 410",
     "firecrawl-search: firecrawl search -> HTTP 410"
   ]
