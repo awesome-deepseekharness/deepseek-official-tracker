@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T04:30:26.278Z",
-  "count": 2954,
+  "updatedAt": "2026-12-19T11:41:18.719Z",
+  "count": 2961,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -94,6 +94,7 @@
     "exa:community:https://linux.do/t/topic/3313590?tl=en",
     "exa:community:https://linux.do/t/topic/3341286?tl=en",
     "exa:community:https://linux.do/t/topic/3365600",
+    "exa:community:https://linux.do/t/topic/3385104",
     "exa:community:https://linux.do/t/topic/3385104/1",
     "exa:community:https://llmkube.com/blog/deepseek-harness-built-its-own-plugin",
     "exa:community:https://news.micker.com.cn/items/ekjam4ie28w4fdn6qee5m3gmi",
@@ -208,6 +209,7 @@
     "exa:rumor:https://guijiagi.com/posts/2026-10-09-17-deepseek-v5-from-scratch-mythos/",
     "exa:rumor:https://hk.investing.com/news/stock-market-news/article-1734712",
     "exa:rumor:https://hourahead.ai/ev/ev_claim_4d5cc7c2fc",
+    "exa:rumor:https://javis.org.cn/news-2026-12-14-deepseek-v5-ascend-rumor.html",
     "exa:rumor:https://juejin.cn/post/7703743273755918363",
     "exa:rumor:https://linux.do/t/topic/3314696",
     "exa:rumor:https://m.itbear.com.cn/html/2026-10/1578898.html",
@@ -222,6 +224,7 @@
     "exa:rumor:https://news.cnyes.com/news/id/6612753",
     "exa:rumor:https://news.mydrivers.com/1/1154/1154337.htm",
     "exa:rumor:https://news.mydrivers.com/1/1166/1166232.htm",
+    "exa:rumor:https://news.mydrivers.com/1/1171/1171543.htm",
     "exa:rumor:https://news.mydrivers.com/1/1171/1171829.htm",
     "exa:rumor:https://news.qq.com/rain/a/20260908A0BSUW00?adChannelId=news_news_tech",
     "exa:rumor:https://news.qq.com/rain/a/20261022A06YVQ00",
@@ -232,6 +235,7 @@
     "exa:rumor:https://news.yuhuanstudio.com/issues/2026-09-22/e314fec7eafa4b48",
     "exa:rumor:https://nitter.jaydenha.uk/Priyannkaaaa/status/2103699253273247809",
     "exa:rumor:https://nuaxi.com/zh/share/68440",
+    "exa:rumor:https://nyheder.promptly.dk/en/rumor-deepseek-reportedly-testing-new-model-called-4-2-flash",
     "exa:rumor:https://pasqualepillitteri.it/zh/news/28975/deepseek-v5-harness-ceshi-wu-guanfang-fabu",
     "exa:rumor:https://post.smzdm.com/p/a03xnpx9/",
     "exa:rumor:https://post.xiaoshuxiong.com/p/21238/",
@@ -1942,6 +1946,7 @@
     "gnewszh:harness:deepseek-harness远程连接：标准化llm服务接入方案---csdn",
     "gnewszh:harness:deepseek-harness通用设置与agent预设深度解析---csdn",
     "gnewszh:harness:deepseek-harness通用设置与agent预设配置全解---csdn",
+    "gnewszh:harness:deepseek-harness通用设置与agent预设配置详解---csdn",
     "gnewszh:harness:deepseek-harness配置解析：通用设置与agent预设双层架构---csdn",
     "gnewszh:harness:deepseek-harness首次披露日活用户超150万---搜狐网",
     "gnewszh:harness:deepseek-harness首次披露：日活用户超150万---钢铁网",
@@ -2385,6 +2390,8 @@
     "gnewszh:zh:deepseek新一轮融资逼近1000亿---finance.sina.com.cn",
     "gnewszh:zh:deepseek新一轮融资逼近1000亿|21世纪经济报道|深度求索|腾讯控股|人工智能相关基金|宁德时代---新浪财经",
     "gnewszh:zh:deepseek新增增值电信业务---新浪财经_金融信息服务商",
+    "gnewszh:zh:deepseek更新自研分布式文件系统3fs，首次公开系统论文---sohu",
+    "gnewszh:zh:deepseek更新自研分布式文件系统3fs，首次公开系统论文---凤凰网科技",
     "gnewszh:zh:deepseek最新一轮融资规模或超800亿元，宁德时代和腾讯承诺大手笔注资---rfi",
     "gnewszh:zh:deepseek最新估值或达6078亿元---21财经",
     "gnewszh:zh:deepseek最新估值或达6078亿元---手机新浪网",
@@ -2957,10 +2964,10 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-19T04:30:26.278Z",
-  "lastFreshCount": 101,
+  "lastSignalsRunAt": "2026-12-19T11:41:18.719Z",
+  "lastFreshCount": 100,
   "cornerErrors": [
-    "arxiv: HTTP 429",
+    "google-news: HTTP 429",
     "x-timeline: firecrawl scrape -> HTTP 410",
     "firecrawl-search: firecrawl search -> HTTP 410"
   ]
