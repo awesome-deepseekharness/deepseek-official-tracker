@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T17:00:54.348Z",
-  "count": 2990,
+  "updatedAt": "2026-12-20T21:16:02.262Z",
+  "count": 2995,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -179,6 +179,7 @@
     "exa:rumor:https://agihunt.info/p/1a23626eb04c77508b3d09c45b6",
     "exa:rumor:https://agihunt.info/p/1a2505ae7c8c51fc7a11cf4a470",
     "exa:rumor:https://agihunt.info/p/1a25109f58092f7afb14eb2c63f",
+    "exa:rumor:https://agihunt.info/p/1a293eea6c59c45c198fd763bdb",
     "exa:rumor:https://ai-oriens.com/en/news/deepseek-year-end-big-model-rumor/",
     "exa:rumor:https://aigeekr.com/deepseek-v5/",
     "exa:rumor:https://aihubmix.com/blog/zh-CN/deepseek-v5-or-v4-2-what-the-release-date-clues-actually-show",
@@ -339,6 +340,7 @@
     "exa:secondary:https://field.10jqka.com.cn/20261212/c682821220.shtml",
     "exa:secondary:https://finance.sina.cn/stock/jdts/2026-09-29/detail-initphzx6049497.d.html?vt=4",
     "exa:secondary:https://finance.sina.com.cn/jjxw/2026-11-03/doc-inixnitq9873453.shtml",
+    "exa:secondary:https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkecpyh7758025.shtml",
     "exa:secondary:https://finance.sina.com.cn/roll/2026-10-05/doc-iniucuei3018521.shtml",
     "exa:secondary:https://finance.sina.com.cn/wm/2026-10-05/doc-iniucuei3009023.shtml",
     "exa:secondary:https://finance.sina.com.cn/wm/2026-11-23/doc-iniztfne8287053.shtml",
@@ -463,6 +465,7 @@
     "exa:secondary:https://www.zhidx.com/p/598364.html",
     "exa:secondary:https://www.zhidx.com/p/602940.html",
     "exa:secondary:https://www.zhidx.com/p/607211.html",
+    "exa:secondary:https://www.zhidx.com/p/621285.html",
     "exa:secondary:https://xiaoan.cc/article/deepseek-harness-kai-qi-quan-qiu-gong-kai-yu-lan-kai-yuan-zh-tt",
     "exa:secondary:https://yage.ai/share/dsh-plugin-ecosystem-20261115.html",
     "exa:secondary:https://yangtzeer.com/news/heavy-hitters/deepseek-harness-desktop-plugin/",
@@ -1367,6 +1370,7 @@
     "gnews:deepseek-v4.1-flash-could-hit-an-estimated-80%-gross-margin-on-huawei-ascend-950",
     "gnews:deepseek-v4.1-flash-debuts-with-$0.003/1m-off-peak-cached-input-rate-and-benchma",
     "gnews:deepseek-v4.1-flash-q4-requires-294-gb-of-ram-vs-152-gb-for-q2---geeky-gadgets",
+    "gnews:deepseek-v4.1-flash-runs-on-one-192gb-ryzen-chip-at-32-tokens-per-second,-with-n",
     "gnews:deepseek-v4.1-flash-update-enables-wish-driven-programming---techzine-global",
     "gnews:deepseek-v4.1-flash-update-was-trained-on-both-nvidia-and-huawei-chips---technol",
     "gnews:deepseek-v4.1-flash-vs-gemini-4-argon-vs-haiku-5.5-[2026]---tech-insider.org",
@@ -2840,6 +2844,7 @@
     "hn:50922254",
     "hn:50943885",
     "hn:50972876",
+    "hn:50979897",
     "openrouter:deepseek/deepseek-v3.2",
     "openrouter:deepseek/deepseek-v3.2-exp",
     "openrouter:deepseek/deepseek-v4-flash",
@@ -2993,10 +2998,11 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-20T17:00:54.348Z",
-  "lastFreshCount": 95,
+  "lastSignalsRunAt": "2026-12-20T21:16:02.261Z",
+  "lastFreshCount": 98,
   "cornerErrors": [
     "cn-tech-media: no DeepSeek items in Chinese tech RSS",
+    "rumours: no rumour items matched",
     "x-timeline: firecrawl scrape -> HTTP 410",
     "firecrawl-search: firecrawl search -> HTTP 410"
   ]
