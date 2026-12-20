@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T11:49:10.000Z",
-  "count": 2988,
+  "updatedAt": "2026-12-20T17:00:54.348Z",
+  "count": 2990,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -216,6 +216,7 @@
     "exa:rumor:https://m.itbear.com.cn/html/2026-10/1578948.html",
     "exa:rumor:https://maxassistant.app/en/news/releases/deepseek-v5-mythos-class-rumor-september/",
     "exa:rumor:https://mindpattern.ai/f/26613",
+    "exa:rumor:https://modelbrief.app/deepseek-v5/",
     "exa:rumor:https://modelbrief.app/zh/deepseek-v5/",
     "exa:rumor:https://modelbrief.app/zh/deepseek-v5/articles/deepseek-v5-specs/",
     "exa:rumor:https://myailoc.com/3361106.html",
@@ -1829,6 +1830,7 @@
     "gnewszh:harness:deepseek-harness-筹建官方插件市场与作者扶持计划，披露-154-万日活、约-3.5-万第三方插件---智源社区",
     "gnewszh:harness:deepseek-harness-装哪个-bot-插件？90%-的人第一步就选错了---53ai",
     "gnewszh:harness:deepseek-harness-配置全解：通用设置与agent预设实战---csdn",
+    "gnewszh:harness:deepseek-harness-配置核心：通用设置与agent预设深度解析---csdn",
     "gnewszh:harness:deepseek-harness-零基础配置：从桌面到手机，插件与识别全链路---csdn",
     "gnewszh:harness:deepseek-harness-默认上传会话日志，如何关闭---pasquale-pillitteri",
     "gnewszh:harness:deepseek-harness三大插件：promptflow、contextguard与schemalock工程实践---csdn",
@@ -2991,8 +2993,8 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-20T11:49:10.000Z",
-  "lastFreshCount": 98,
+  "lastSignalsRunAt": "2026-12-20T17:00:54.348Z",
+  "lastFreshCount": 95,
   "cornerErrors": [
     "cn-tech-media: no DeepSeek items in Chinese tech RSS",
     "x-timeline: firecrawl scrape -> HTTP 410",
