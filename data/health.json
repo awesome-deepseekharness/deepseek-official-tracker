@@ -1,11 +1,8 @@
 {
-  "checkedAt": "2026-12-20T10:31:49.015Z",
-  "ok": false,
-  "issueCount": 2,
-  "issues": [
-    "link timeout: https://api-docs.deepseek.com/updates#date-2026-04-24 (api-changelog.md: DeepSeek-V4)",
-    "link timeout: https://api-docs.deepseek.com/updates#date-2025-09-22 (api-changelog.md: DeepSeek-V3.1-Terminus)"
-  ],
+  "checkedAt": "2026-12-21T12:30:40.403Z",
+  "ok": true,
+  "issueCount": 0,
+  "issues": [],
   "stats": {
     "NEWS.md": 12,
     "api-changelog.md": 26,
@@ -27,7 +24,7 @@
       "zh": "2026-12-17"
     },
     "linksChecked": 15,
-    "signalsAgeDays": 0.26,
-    "rumourRows": 16
+    "signalsAgeDays": 0.32,
+    "rumourRows": 0
   }
 }
