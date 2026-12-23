@@ -43,13 +43,13 @@ v0.3.0-rc.5
 <summary>Recent official updates</summary>
 
 - **2026-12-23** [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.5](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5)
+- **2026-12-23** [deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.1](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1)
 - **2026-12-23** [v0.3.0-rc.5](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.5)
+- **2026-12-23** [v0.4.0-alpha.1](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.4.0-alpha.1)
 - **2026-12-17** [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.4](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4)
 - **2026-12-17** [v0.3.0-rc.4](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.4)
 - **2026-12-16** [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.3](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3)
 - **2026-12-16** [v0.3.0-rc.3](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.3)
-- **2026-12-14** [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2)
-- **2026-12-14** [v0.3.0-rc.2](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.2)
 </details>
 
 ## Harness desktop, release tracking and community news

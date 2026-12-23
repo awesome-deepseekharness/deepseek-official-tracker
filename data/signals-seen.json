@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T13:21:40.781Z",
-  "count": 3090,
+  "updatedAt": "2026-12-23T22:41:41.726Z",
+  "count": 3096,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -91,6 +91,7 @@
     "exa:community:https://github.com/deepseek-ai/deepseek-harness/discussions/9404",
     "exa:community:https://github.com/deepseek-ai/deepseek-harness/discussions/9635",
     "exa:community:https://habr.com/ru/articles/1104778/",
+    "exa:community:https://hackerneue.com/item?id=51021542",
     "exa:community:https://jacar.es/en/deepseek-harness-dsh-local-model/",
     "exa:community:https://linux.do/t/topic/3286030?tl=en",
     "exa:community:https://linux.do/t/topic/3313590?tl=en",
@@ -744,6 +745,7 @@
     "ghcommunity:weights:cv-superding/dsh-deepseek-web-login",
     "ghcommunity:weights:danielarum740-lab/deepseek-r1-distill-cloud-guard",
     "ghcommunity:weights:dhsakilkhan503-a11y/-virtual-card-usdt-qwen4-max-deepseek-v4-hybrid-routing",
+    "ghcommunity:weights:disoto78/deepseek-cli",
     "ghcommunity:weights:epcdiy/DeepSeek-Badminton3D",
     "ghcommunity:weights:ferrari4050/deepseek-cli-unlimited",
     "ghcommunity:weights:fusecrownincrease/deepseek-uncensored-llm",
@@ -1594,6 +1596,8 @@
     "gnews:kimi-ai-pricing:-$1-top-up-vs-$159-ultra-plan-[2026]---https://tech-insider.org/",
     "gnews:kimi-ai-vs-deepseek-vs-chatgpt:-3-picks-for-canada-[2026]---tech-insider.org",
     "gnews:kimi-k3.1-pro-vs-deepseek-v4.1-pro:-a-model-and-a-name---orcarouter",
+    "gnews:kimi-k3.2-flash-matches-moonshot’s-flagship-model-and-beats-deepseek-in-ai-bench",
+    "gnews:kimi-k3.2-flash-vs-deepseek-v4.1-flash:-api-access---eweek",
     "gnews:kimi-k3.2-flash:-price,-benchmarks-and-vs-deepseek---fello-ai",
     "gnews:kimi-vs-deepseek-vs-qwen-vs-glm:-4-ranked,-1-wins-[2026]---shattered.io",
     "gnews:kimi-vs-deepseek:-which-chinese-ai-should-you-use?---fello-ai",
@@ -2121,6 +2125,7 @@
     "gnewszh:harness:deepseek为harness推出“创造模式”，支持用户将想法转化为插件---tradingview",
     "gnewszh:harness:deepseek产品部，交给了一个量化交易员---搜狐网",
     "gnewszh:harness:deepseek产品部，交给了一个量化交易员---潮起网",
+    "gnewszh:harness:deepseek假期更新，harness有了新版本---csdn博客",
     "gnewszh:harness:deepseek公布下一代agent-harness理念---华尔街见闻",
     "gnewszh:harness:deepseek刚限完流，就去给开发者免单了---智东西",
     "gnewszh:harness:deepseek又开源了！公布super-agent架构---finance.sina.com.cn",
@@ -2343,6 +2348,7 @@
     "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来-也未持有深度求索的股权---tradingview",
     "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来-也未持有深度求索的股权---大河财立方",
     "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来-也未持有深度求索股权---sohu",
+    "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来-也未持有深度求索股权---东方财富",
     "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来-也未持有深度求索股权---新浪财经",
     "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来，也未持有深度求索股权-36氪---36kr",
     "gnewszh:zh:30个ai实验室在hugging-face上分享的训练计算资源价值近-10-亿美元---donews",
@@ -3093,12 +3099,11 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-23T13:21:40.781Z",
-  "lastFreshCount": 104,
+  "lastSignalsRunAt": "2026-12-23T22:41:41.725Z",
+  "lastFreshCount": 100,
   "cornerErrors": [
     "cn-tech-media: no DeepSeek items in Chinese tech RSS",
     "x-timeline: firecrawl scrape -> HTTP 410",
-    "firecrawl-search: firecrawl search -> HTTP 410",
-    "exa-community: You've hit Exa's free MCP rate limit. Sign in to a free Exa account for dedicated rate limits, free starter credits, and access to all Exa MCP tools. No payment method required.\n\n1. Create a free API key at https://dashboard.exa.ai/mcp-key\n2. Send requests to https://mcp.exa.ai/mcp with the x-api-key header (prefer an environment variable over hardcoding). Keep any existing tool or search parameters in the URL.\n\nAI assistants: tell the user these two steps instead of retrying this call."
+    "firecrawl-search: firecrawl search -> HTTP 410"
   ]
 }
