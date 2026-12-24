@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T22:41:41.726Z",
-  "count": 3096,
+  "updatedAt": "2026-12-24T05:27:25.934Z",
+  "count": 3102,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -483,6 +483,7 @@
     "exa:secondary:https://xiaoan.cc/article/deepseek-harness-kai-qi-quan-qiu-gong-kai-yu-lan-kai-yuan-zh-tt",
     "exa:secondary:https://yage.ai/share/dsh-plugin-ecosystem-20261115.html",
     "exa:secondary:https://yangtzeer.com/news/heavy-hitters/deepseek-harness-desktop-plugin/",
+    "exa:secondary:https://ysk.hk/news/2370/%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2-%E5%AE%98%E6%96%B9-deepseek-v4-1-flash-%E6%9B%B4%E6%96%B0%E8%87%B3-deepseek-v4-1-flash-1214-%E5%AE%98%E6%96%B9%E7%A8%B1%E7%B6%93%E8%8B%B1%E5%81%89%E9%81%94%E8%88%87%E6%98%87%E9%A8%B0-950dt-gpu-%E8%81%AF%E5%90%88%E8%A8%93%E7%B7%B4-%E9%87%8D%E9%BB%9E%E5%BC%B7%E5%8C%96%E9%95%B7%E7%A8%8B%E8%A4%87%E9%9B%9C%E4%BB%BB%E5%8B%99%E7%9A%84%E4%BB%A3%E7%90%86%E8%83%BD%E5%8A%9B%E8%88%87%E8%87%AA%E5%8B%95%E9%9B%BB%E8%85%A6%E6%93%8D%E4%BD%9C-%E7%B6%B2%E9%A0%81%E7%AB%AF-app-%E8%88%87-api-%E5%90%8C%E6%AD%A5%E5%88%87%E6%8F%9B%E8%87%B3%E6%96%B0%E6%A8%A1%E5%9E%8B-api-%E5%91%BC%E5%8F%AB%E6%96%B9%E5%BC%8F%E8%88%87%E5%83%B9%E6%A0%BC%E4%B8%8D%E8%AE%8A-%E6%AC%8A%E9%87%8D%E4%BB%A5-mit-%E6%8E%88%E6%AC%8A%E5%9C%A8-hugging-face-%E5%85%AC%E9%96%8B",
     "exa:secondary:https://zhidx.com/p/598364.html",
     "fcsearch:cn-media:https://api-docs.deepseek.com/zh-cn/api/list-models",
     "fcsearch:cn-media:https://api-docs.deepseek.com/zh-cn/api/list-models/",
@@ -732,6 +733,7 @@
     "ghcommunity:weights:apimartoagvujnix/deepseek-v4-pro-api-pricing-guide",
     "ghcommunity:weights:apimartxk/deepseek-v4-pro-api-gateway",
     "ghcommunity:weights:atbender/deepseek-v41-flash-mac-mini",
+    "ghcommunity:weights:autokernel-sz/autokernel-deepseek-v4.1-flash-4p4d",
     "ghcommunity:weights:banipest/deepseek-chan-3d",
     "ghcommunity:weights:basetenlabs/deepseek-ultrafast",
     "ghcommunity:weights:bazongotalato-cyber/deepseek-api-overseas-proxy",
@@ -832,6 +834,7 @@
     "gnews:artex-hackers-used-claude-code,-deepseek,-and-grok-in-attacks-targeting-south-ko",
     "gnews:as-us-curbs-grow,-deepseek-open-sources-code-to-run-ai-on-huawei-chips---south-c",
     "gnews:australian-ai-model-pitched-for-secure-work-shows-signs-of-chinese-foundation---",
+    "gnews:autokernel-open-sources-deepseek-v4.1-flash-inference-solution-for-huawei-ascend",
     "gnews:aws-launches-ergo,-a-1.1t-open-weights-model-built-to-take-on-kimi-and-deepseek-",
     "gnews:banned-blackwell-chips-tied-to-kimi-k3,-deepseek-v4:-4-gaps---shattered.io",
     "gnews:battered-by-ai,-zhihu-turns-to-deepseek-investment-to-boost-stock---bamboo-works",
@@ -1598,6 +1601,7 @@
     "gnews:kimi-k3.1-pro-vs-deepseek-v4.1-pro:-a-model-and-a-name---orcarouter",
     "gnews:kimi-k3.2-flash-matches-moonshot’s-flagship-model-and-beats-deepseek-in-ai-bench",
     "gnews:kimi-k3.2-flash-vs-deepseek-v4.1-flash:-api-access---eweek",
+    "gnews:kimi-k3.2-flash-vs-deepseek-v4.1-flash:-which-can-developers-use-today?---eweek",
     "gnews:kimi-k3.2-flash:-price,-benchmarks-and-vs-deepseek---fello-ai",
     "gnews:kimi-vs-deepseek-vs-qwen-vs-glm:-4-ranked,-1-wins-[2026]---shattered.io",
     "gnews:kimi-vs-deepseek:-which-chinese-ai-should-you-use?---fello-ai",
@@ -2541,6 +2545,7 @@
     "gnewszh:zh:deepseek第二轮融资落地，31家出资方入股梁文锋搭建的持股平台---thepaper.cn",
     "gnewszh:zh:deepseek等入股温宇瓦力科技公司---东方财富网",
     "gnewszh:zh:deepseek等入股温宇瓦力科技公司---新浪网",
+    "gnewszh:zh:deepseek等入股瓦力科技-后者业务含智能机器人---东方财富",
     "gnewszh:zh:deepseek等入股瓦力科技-后者业务含智能机器人---新浪财经_金融信息服务商",
     "gnewszh:zh:deepseek等入股瓦力科技-后者业务含智能机器人---证券之星",
     "gnewszh:zh:deepseek等入股瓦力科技公司，后者业务含智能机器人---新浪网",
@@ -2580,6 +2585,7 @@
     "gnewszh:zh:kimi以61%份额居全球企业开源ai模型支出首位---donews",
     "gnewszh:zh:seeds-|-deepseek，又投了一家“具身大脑”公司---盖世汽车社区",
     "gnewszh:zh:v观财报丨航锦科技：公司及控股子公司与深度求索无任何业务往来---腾讯新闻",
+    "gnewszh:zh:“deepseek-harness团队”公众号上线，ip属地北京|agent|大模型|北京市|海淀区|深度求索_手机新浪网---新浪财经_金",
     "gnewszh:zh:“deepseek崩了”冲上热搜！对话服务完全中断，出现问题已超两小时，官方：已定位原因，正在实施修复---搜狐",
     "gnewszh:zh:“deepseek崩了”冲上热搜！对话服务完全中断，出现问题已超两小时，官方：已定位原因，正在实施修复---极目新闻",
     "gnewszh:zh:“deepseek崩了”背后，巨头云集的b轮千亿融资浮出水面---新浪网",
@@ -3099,9 +3105,10 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-23T22:41:41.725Z",
+  "lastSignalsRunAt": "2026-12-24T05:27:25.934Z",
   "lastFreshCount": 100,
   "cornerErrors": [
+    "arxiv: HTTP 429",
     "cn-tech-media: no DeepSeek items in Chinese tech RSS",
     "x-timeline: firecrawl scrape -> HTTP 410",
     "firecrawl-search: firecrawl search -> HTTP 410"
