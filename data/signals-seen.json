@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T22:36:33.324Z",
-  "count": 3122,
+  "updatedAt": "2026-12-25T05:11:08.910Z",
+  "count": 3127,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -196,6 +196,7 @@
     "exa:rumor:https://airebao.com/item/48240",
     "exa:rumor:https://aiweekly.co/alerts/deepseek-to-pre-train-on-huawei-ascend-950dt-by-end-of-2026",
     "exa:rumor:https://apineed.com/blog/deepseek-v5-leak-analysis",
+    "exa:rumor:https://ask.yugatech.com/news/deepseek-v5-release-date-huawei-chips-and-what-we-know-so-far/",
     "exa:rumor:https://bittide.aicompass.dev/article/7b0cb097-9df9-4b17-a0ff-a64afa6acc3c?locale=zh",
     "exa:rumor:https://cellcog.ai/blog/deepseek-v5-release-date/",
     "exa:rumor:https://chooseto.ai/watch/ywxqOmemJEU",
@@ -791,6 +792,10 @@
     "ghcommunity:weights:theogravity/deepseek-flash-v4.1-dual-rtx-6000",
     "ghcommunity:weights:thrift34/deepseek-portable",
     "ghcommunity:weights:tonyd2wild/DeepSeek-V4.1-Flash-vLLM-DGX-Spark",
+    "ghcommunity:weights:uhysejitareco/deepseek-v4-1-flash-1017-uncensored-api",
+    "ghcommunity:weights:uhysejitareco/deepseek-v4-1-flash-1214-abliterated-api",
+    "ghcommunity:weights:uhysejitareco/deepseek-v4-1-flash-1214-api",
+    "ghcommunity:weights:uhysejitareco/orcacyber-deepseek-v4-1-flash-thinking-api",
     "ghcommunity:weights:vcruz305/DeepSeek-V4.1-Flash-1214-SAGE-REXL3-recipe",
     "ghcommunity:weights:vobl1999/Deepseek-Harness-Easy-Setup",
     "ghcommunity:weights:washer46/deepseek-r1-local-fp8-x64",
@@ -3125,10 +3130,14 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-24T22:36:33.323Z",
-  "lastFreshCount": 105,
+  "lastSignalsRunAt": "2026-12-25T05:11:08.909Z",
+  "lastFreshCount": 98,
   "cornerErrors": [
+    "arxiv: HTTP 429",
+    "google-news: HTTP 503",
+    "google-news-zh: zh Google News returned nothing",
     "cn-tech-media: no DeepSeek items in Chinese tech RSS",
+    "rumours: no rumour items matched",
     "x-timeline: firecrawl scrape -> HTTP 410",
     "firecrawl-search: firecrawl search -> HTTP 410"
   ]
