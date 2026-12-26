@@ -126,7 +126,9 @@
     "deepseek-ai/deepseek-harness|dsh-v0.3.0-rc.4",
     "deepseek-ai/deepseek-harness|dsh-v0.3.0-rc.5",
     "deepseek-ai/deepseek-harness|dsh-v0.4.0-alpha.1",
-    "deepseek-ai/deepseek-harness|dsh-v0.4.0-alpha.2"
+    "deepseek-ai/deepseek-harness|dsh-v0.4.0-alpha.2",
+    "deepseek-ai/deepseek-harness|dsh-v0.4.0-rc.1",
+    "deepseek-ai/deepseek-harness|dsh-v0.4.0-alpha.3"
   ],
   "npm": [
     "0.0.1-rc.1",
@@ -186,7 +188,9 @@
     "0.3.0-rc.4",
     "0.3.0-rc.5",
     "0.4.0-alpha.1",
-    "0.4.0-alpha.2"
+    "0.4.0-alpha.2",
+    "0.4.0-alpha.3",
+    "0.4.0-rc.1"
   ],
   "huggingface": [
     "deepseek-ai/DeepSeek-V4-Pro-0813",
