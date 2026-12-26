@@ -28,13 +28,13 @@
 
 **For:** people following DeepSeek news and Harness desktop updates · API users tracking pricing and deprecations · researchers watching model weights · developers following CLI releases and the plugin ecosystem.
 
-## 🔥 Latest — Search API now supports image search (2026-12-25)
+## 🔥 Latest — deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.2 (2026-12-26)
 
-**Official update** · [Search API now supports image search](https://api-docs.deepseek.com/updates#date-2026-12-25)
+**Prerelease / preview** · [deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2)
 
-The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search. Results contain images and text, and image search is billed at the same rate as text search.
+v0.4.0-alpha.2
 
-- **Harness:** 2026-12-23 · [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.5](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5) · Prerelease / preview
+- **Harness:** 2026-12-26 · [deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2) · Prerelease / preview
 - **Latest model / API announcement:** 2026-12-25 · [Search API now supports image search](https://api-docs.deepseek.com/updates#date-2026-12-25)
 - **All official updates:** [FEED.md](FEED.md) · [GitHub releases](releases.md) · [npm](npm.md)
 - **Media, community & rumours (unverified):** [SIGNALS.md](SIGNALS.md) · [Insights](insights.md)
@@ -42,14 +42,14 @@ The Search API now supports image search, powered by DeepSeek's in-house search 
 <details>
 <summary>Recent official updates</summary>
 
+- **2026-12-26** [deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2)
+- **2026-12-26** [v0.4.0-alpha.2](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.4.0-alpha.2)
 - **2026-12-25** [Search API now supports image search](https://api-docs.deepseek.com/updates#date-2026-12-25)
 - **2026-12-23** [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.5](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5)
 - **2026-12-23** [deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.1](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1)
 - **2026-12-23** [v0.3.0-rc.5](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.5)
 - **2026-12-23** [v0.4.0-alpha.1](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.4.0-alpha.1)
 - **2026-12-17** [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.4](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4)
-- **2026-12-17** [v0.3.0-rc.4](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.3.0-rc.4)
-- **2026-12-16** [deepseek-ai/deepseek-harness release dsh-v0.3.0-rc.3](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3)
 </details>
 
 ## Harness desktop, release tracking and community news
