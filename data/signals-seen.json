@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T22:36:56.138Z",
-  "count": 3153,
+  "updatedAt": "2026-12-26T05:08:45.007Z",
+  "count": 3156,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -77,6 +77,7 @@
     "exa:community:https://github.com/deepseek-ai/deepseek-harness/discussions/14328",
     "exa:community:https://github.com/deepseek-ai/deepseek-harness/discussions/14707",
     "exa:community:https://github.com/deepseek-ai/deepseek-harness/discussions/14951",
+    "exa:community:https://github.com/deepseek-ai/deepseek-harness/discussions/16123",
     "exa:community:https://github.com/deepseek-ai/deepseek-harness/discussions/5675",
     "exa:community:https://github.com/deepseek-ai/deepseek-harness/discussions/5856",
     "exa:community:https://github.com/deepseek-ai/deepseek-harness/discussions/6106",
@@ -437,6 +438,7 @@
     "exa:secondary:https://www.163.com/dy/article/L8ADUHN40556OXHR.html?f=post1603_tab_news",
     "exa:secondary:https://www.163.com/dy/article/LARAUN2O0514R9P4.html",
     "exa:secondary:https://www.163.com/dy/article/LCE2KI360556KHRQ.html",
+    "exa:secondary:https://www.163.com/dy/article/LF0HOMI00556ODSC.html?f=post1603_tab_news",
     "exa:secondary:https://www.163264.com/15687",
     "exa:secondary:https://www.80aj.com/2026/09/29/deepseek-desktop-dsh-0-2-0-rc1/",
     "exa:secondary:https://www.admin5.com/article/20261002/16704098.shtml",
@@ -3145,6 +3147,7 @@
     "v2ex:1265810",
     "v2ex:1266774",
     "v2ex:1266936",
+    "v2ex:1267566",
     "x:2083084415157022911",
     "x:2087864585504305397",
     "x:2087887408440164663",
@@ -3156,8 +3159,8 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-25T22:36:56.138Z",
-  "lastFreshCount": 104,
+  "lastSignalsRunAt": "2026-12-26T05:08:45.006Z",
+  "lastFreshCount": 97,
   "cornerErrors": [
     "cn-tech-media: no DeepSeek items in Chinese tech RSS",
     "x-timeline: firecrawl scrape -> HTTP 410",
