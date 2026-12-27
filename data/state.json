@@ -190,7 +190,8 @@
     "0.4.0-alpha.1",
     "0.4.0-alpha.2",
     "0.4.0-alpha.3",
-    "0.4.0-rc.1"
+    "0.4.0-rc.1",
+    "0.0.0-stage.1"
   ],
   "huggingface": [
     "deepseek-ai/DeepSeek-V4-Pro-0813",

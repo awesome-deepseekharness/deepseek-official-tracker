@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T12:52:08.689Z",
-  "count": 3198,
+  "updatedAt": "2026-12-27T21:58:57.540Z",
+  "count": 3203,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -898,6 +898,7 @@
     "gnews:china's-ai-industry-closes-ranks-as-deepseek-ships-open-source-software-for-huaw",
     "gnews:china's-ai-lab-deepseek-that-shocked-wall-street,-wiping-trillions-of-dollars-in",
     "gnews:china's-deepseek,-minimax-win-approval-for-ai-global-use,-state-media-affiliated",
+    "gnews:china's-deepseek,-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance---nikkei",
     "gnews:china's-deepseek,-peers-launch-16-ai-models-in-month-despite-anthropic-warning--",
     "gnews:china's-deepseek-annualised-revenue-run-rate-hits-$1-billion,-the-information-re",
     "gnews:china's-deepseek-debuts-improved-low-cost-ai-as-tech-doubts-swirl---nikkei-asia",
@@ -1905,11 +1906,14 @@
     "gnewszh:harness:deepseek-harness-0.3.0-首个候选版本发布：支持-qq、telegram、飞书等插件---白鲸出海",
     "gnewszh:harness:deepseek-harness-0.3.0首个候选版本发布：支持qq、telegram、飞书等插件---手机新浪网",
     "gnewszh:harness:deepseek-harness-0.4.0-rc.1：rc.2-将于周一发布，之后会推出新模型吗？---orcarouter",
+    "gnewszh:harness:deepseek-harness-0.4.0-来了：会话全文搜索、辅助模型、多工作区，这次更新有点猛---53ai",
+    "gnewszh:harness:deepseek-harness-0.4.0-深度解析：会话搜索、辅助模型与多工作区---积墨-ai",
     "gnewszh:harness:deepseek-harness-0.4.0-首个-rc-版本发布：新增会话全文搜索、辅助模型配置等功能---新浪财经",
     "gnewszh:harness:deepseek-harness-0.4.0-首个rc-版本发布：新增会话全文搜索、辅助模型配置等功能--产业链---光通信pro",
     "gnewszh:harness:deepseek-harness-0.4.0首个rc版本发布，新增会话全文搜索与辅助模型配置---新浪网",
     "gnewszh:harness:deepseek-harness-0.4.0首个候选版上线：新增会话全文搜索-多模型协作更省算力---新浪财经",
     "gnewszh:harness:deepseek-harness-0.4.0首个候选版本上线github---新浪网",
+    "gnewszh:harness:deepseek-harness-0.4.0首个候选版本上线github---新浪财经",
     "gnewszh:harness:deepseek-harness-cve-2026-82533：一条命令即可逃逸沙箱---orcarouter",
     "gnewszh:harness:deepseek-harness-desktop：本地大模型推理调度中枢解析---csdn",
     "gnewszh:harness:deepseek-harness-java复刻：ddd驱动的大模型集成框架---csdn",
@@ -2981,6 +2985,7 @@
     "gnewszh:zh:黃樂關聯企業投資deepseek-涉供應受限ai芯片---新唐人電視台",
     "gnewszh:zh:黄乐爆参与投资deepseek-承诺提供“辉达blackwell晶片”---国际---即时国际---sin-chew",
     "gnewszh:zh:黄乐爆参与投资deepseek-承诺提供“辉达blackwell晶片”---国际---即时国际---sin-chew-daily",
+    "gnewszh:zh:黄仁勋称deepseek若在华为芯片首发将对美国是灾难---新浪财经",
     "gnewszh:zh:黄仁勋警告成真-深度求索首发华为昇腾---新浪网",
     "gnewszh:zh:黄仁勋辞职风波加剧不确定性-中国ai大模型迎至暗时刻？---香港01",
     "gnewszh:zh:黑鲸入水：deepseek开源“ai手脚”，ai时代商业模式逐渐清晰---新浪财经",
@@ -3201,11 +3206,14 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-27T12:52:08.688Z",
-  "lastFreshCount": 104,
+  "lastSignalsRunAt": "2026-12-27T21:58:57.539Z",
+  "lastFreshCount": 100,
   "cornerErrors": [
     "cn-tech-media: no DeepSeek items in Chinese tech RSS",
     "x-timeline: firecrawl scrape -> HTTP 410",
-    "firecrawl-search: firecrawl search -> HTTP 410"
+    "firecrawl-search: firecrawl search -> HTTP 410",
+    "exa-news: You've hit Exa's free MCP rate limit. Sign in to a free Exa account for dedicated rate limits, free starter credits, and access to all Exa MCP tools. No payment method required.\n\n1. Create a free API key at https://dashboard.exa.ai/mcp-key\n2. Send requests to https://mcp.exa.ai/mcp with the x-api-key header (prefer an environment variable over hardcoding). Keep any existing tool or search parameters in the URL.\n\nAI assistants: tell the user these two steps instead of retrying this call.",
+    "exa-community: You've hit Exa's free MCP rate limit. Sign in to a free Exa account for dedicated rate limits, free starter credits, and access to all Exa MCP tools. No payment method required.\n\n1. Create a free API key at https://dashboard.exa.ai/mcp-key\n2. Send requests to https://mcp.exa.ai/mcp with the x-api-key header (prefer an environment variable over hardcoding). Keep any existing tool or search parameters in the URL.\n\nAI assistants: tell the user these two steps instead of retrying this call.",
+    "exa-rumours: You've hit Exa's free MCP rate limit. Sign in to a free Exa account for dedicated rate limits, free starter credits, and access to all Exa MCP tools. No payment method required.\n\n1. Create a free API key at https://dashboard.exa.ai/mcp-key\n2. Send requests to https://mcp.exa.ai/mcp with the x-api-key header (prefer an environment variable over hardcoding). Keep any existing tool or search parameters in the URL.\n\nAI assistants: tell the user these two steps instead of retrying this call."
   ]
 }
