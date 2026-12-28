@@ -16,14 +16,15 @@
     ],
     "links": [
       "https://deepseek-harness.github.io/deepseek-harness/guide/quickstart",
+      "https://download.deepseek.com/desktop/dsh-latest-linux-x64.AppImage",
       "https://download.deepseek.com/desktop/dsh-latest-macos-arm64.dmg",
       "https://download.deepseek.com/desktop/dsh-latest-windows-x64.exe",
       "https://github.com/deepseek-ai/deepseek-harness"
     ],
     "published": null,
-    "fingerprint": "1fee217ac8cf651cb85fa819d9c582495503b73d32dec8e620fc8d6b82bd6e8c",
+    "fingerprint": "466837dc765b46b6b1980c70631e17afd0a2fdcd12fbfa7df2379eb9ff5689ec",
     "url": "https://www.deepseek.com/harness/",
     "firstObservedAt": "2026-10-02T03:38:19.531Z",
-    "observedAt": "2026-10-02T03:38:19.531Z"
+    "observedAt": "2026-12-28T15:53:46.062Z"
   }
 }

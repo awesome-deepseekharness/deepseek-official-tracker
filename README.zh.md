@@ -28,9 +28,11 @@
 
 **适合：** 关注 DeepSeek 最新消息和 Harness 桌面端的读者 · 追踪计费与弃用通知的 API 用户 · 关注模型权重的研究者 · 关注 CLI 发布与插件生态的开发者。
 
-## 🔥 最新 — v0.0.0-stage.1 (2026-12-27)
+## 🔥 最新 — DeepSeek Harness｜共探智能上限 (page change observed / 页面变化观测) (2026-12-28)
 
-**已发布版本；稳定状态以上游为准** · [v0.0.0-stage.1](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.0.0-stage.1)
+**官网产品页观测；观测日期不代表发布日期** · [DeepSeek Harness｜共探智能上限 (page change observed / 页面变化观测)](https://www.deepseek.com/harness/)
+
+使用 DeepSeek Harness 整理文档、分析表格、编写代码和安排定时任务，通过可自由组合的插件拓展 Agent 能力。 Observation date / 观测日期: 2026-12-28. The page does not state a publication date; this is not a release date. 官方页面未注明发布日期，此日期不代表发布日。
 
 - **Harness:** 2026-12-26 · [deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2) · 预发布 / 候选版
 - **最近模型 / API 公告:** 2026-12-25 · [Search API now supports image search](https://api-docs.deepseek.com/updates#date-2026-12-25)
@@ -40,6 +42,7 @@
 <details>
 <summary>近期官方更新</summary>
 
+- **2026-12-28** [DeepSeek Harness｜共探智能上限 (page change observed / 页面变化观测)](https://www.deepseek.com/harness/)
 - **2026-12-27** [v0.0.0-stage.1](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.0.0-stage.1)
 - **2026-12-26** [deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2)
 - **2026-12-26** [deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.3](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.3)
@@ -47,7 +50,6 @@
 - **2026-12-26** [v0.4.0-alpha.2](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.4.0-alpha.2)
 - **2026-12-26** [v0.4.0-alpha.3](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.4.0-alpha.3)
 - **2026-12-26** [v0.4.0-rc.1](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.4.0-rc.1)
-- **2026-12-25** [Search API now supports image search](https://api-docs.deepseek.com/updates#date-2026-12-25)
 </details>
 
 ## Harness 桌面端、版本发布与社区动态
