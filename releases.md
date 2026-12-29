@@ -1,5 +1,23 @@
 # DeepSeek Official GitHub Releases & Tags
 
+## [2026-12-29] deepseek-ai/deepseek-harness release dsh-v0.4.1-alpha.1
+
+v0.4.1-alpha.1
+
+[Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1)
+
+---
+
+## [2026-12-29] deepseek-ai/deepseek-harness release dsh-v0.4.0-rc.2
+
+v0.4.0-rc.2
+
+[Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.2)
+
+---
+
+---
+
 ## [2026-12-26] deepseek-ai/deepseek-harness release dsh-v0.4.0-rc.1
 
 v0.4.0-rc.1
