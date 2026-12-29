@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T14:44:38.982Z",
-  "count": 3258,
+  "updatedAt": "2026-12-29T23:15:46.690Z",
+  "count": 3268,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -213,6 +213,7 @@
     "exa:rumor:https://chooseto.ai/watch/ywxqOmemJEU",
     "exa:rumor:https://cordisfield.com/architecture/deepseek-harness-roadmap-leak-what-it-teaches-us-about-deepseek-v5",
     "exa:rumor:https://cryptobriefing.com/deepseek-4-2-flash-canary-testing/",
+    "exa:rumor:https://cryptobriefing.com/deepseek-preparing-new-model-launch/",
     "exa:rumor:https://dc.hhhl.cc/s/9p85us/github_deepseek",
     "exa:rumor:https://denghy.cn/articles/deepseek-harness-desktop-pro-rumor",
     "exa:rumor:https://dshhot.com/items/up38d18rxb0xq1zfjp43ox8xq",
@@ -368,6 +369,7 @@
     "exa:secondary:https://eogee.com/article/413",
     "exa:secondary:https://eogee.com/article/490",
     "exa:secondary:https://eu.36kr.com/zh/p/4005355518726025",
+    "exa:secondary:https://eu.36kr.com/zh/p/4132872422811141",
     "exa:secondary:https://feng.ifeng.com/c/8yHu1ThOxqJ",
     "exa:secondary:https://field.10jqka.com.cn/20261212/c682821220.shtml",
     "exa:secondary:https://finance.sina.cn/stock/jdts/2026-09-29/detail-initphzx6049497.d.html?vt=4",
@@ -409,6 +411,7 @@
     "exa:secondary:https://nav.aitube.vip/57594.html",
     "exa:secondary:https://news.10jqka.com.cn/20260929/c680375915.shtml",
     "exa:secondary:https://news.10jqka.com.cn/20261105/c681523749.shtml",
+    "exa:secondary:https://news.cnyes.com/news/id/6707881",
     "exa:secondary:https://news.cocoloop.cn/2026/11/deepseek-harness-154m-dau/",
     "exa:secondary:https://news.daheiai.com/changelog_detail.php?id=DeepSeek+Harness%3A402371422",
     "exa:secondary:https://news.daheiai.com/changelog_detail.php?id=DeepSeek+Harness%3A441607356",
@@ -449,6 +452,7 @@
     "exa:secondary:https://topaimap.com/article/deepseek-harness-0-2-3-alpha-nov22.html",
     "exa:secondary:https://udn.com/news/story/7333/9796252",
     "exa:secondary:https://wallstreetcn.com/articles/3782792",
+    "exa:secondary:https://windowsforum.com/news/deepseek-harness-v0-4-0-rc-1-adds-linux-appimage-and-windows-arm64-builds.458965/",
     "exa:secondary:https://wink.run/pings/content/244872",
     "exa:secondary:https://wittywires.com/activity/item/?id=67056",
     "exa:secondary:https://www.163.com/dy/article/L81BCOVV051180F7.html",
@@ -1114,6 +1118,7 @@
     "gnews:deepseek-ban-creates-new-compliance-and-reporting-obligations-for-contractors---",
     "gnews:deepseek-barred-from-government-agency-it-systems---politico",
     "gnews:deepseek-barred-from-u.s.-civilian-agency-systems-and-contracts---quartz",
+    "gnews:deepseek-beat-openai-and-anthropic-in-a-$1,000-test.-here's-what-one-economist-s",
     "gnews:deepseek-begins-limited-time-beta-of-v4.1-flash-multimodal-model---technode",
     "gnews:deepseek-bets-big-on-huawei-chips-to-bypass-u.s.-export-controls---the-informati",
     "gnews:deepseek-bets-on-robot-brains-with-$400m-start-up-led-by-ex-tencent-scientist---",
@@ -1248,6 +1253,7 @@
     "gnews:deepseek-made-its-name-with-cheap-ai-models.-now-it’s-undercutting-search-api-ri",
     "gnews:deepseek-made-search-almost-free.-the-number-it-returns-is-the-bigger-story---vo",
     "gnews:deepseek-makes-v4.1-flash-1017-official-with-mit-licensed-weights-and-stronger-a",
+    "gnews:deepseek-may-be-preparing-a-new-model-launch,-ai-watcher-andrew-curran-says---cr",
     "gnews:deepseek-may-close-frontier-ai-models-under-new-safety-policy---dataconomy",
     "gnews:deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks---pymn",
     "gnews:deepseek-may-keep-its-most-powerful-ai-models-closed-source-for-safety---south-c",
@@ -1815,6 +1821,7 @@
     "gnews:swe-2-flash-vs-deepseek-v4-flash:-two-units,-one-gap---orcarouter",
     "gnews:tencent,-deepseek,-qwen-staff-flag-risks-of-open-weights---fourweekmba",
     "gnews:tencent-begins-testing-cloud-storage-built-for-ai-agents,-including-deepseek-and",
+    "gnews:tencent-beta-tests-ai-agent-cloud-drive-for-deepseek,-openclaw---ai-weekly",
     "gnews:tencent-hy4-vs-deepseek-v4.1-pro:-only-one-has-an-endpoint---orcarouter",
     "gnews:tencent-hy4.1-flash:-$0.05-a-task-vs-deepseek-at-$0.40---shattered.io",
     "gnews:tencent-launches-hy4-in-bid-to-break-into-ai’s-top-tier-of-open-weight-models---",
@@ -2484,6 +2491,7 @@
     "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来-也未持有深度求索股权---sohu",
     "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来-也未持有深度求索股权---东方财富",
     "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来-也未持有深度求索股权---新浪财经",
+    "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来-也未持有深度求索股权---证券之星",
     "gnewszh:zh:2连板航锦科技：与深度求索无任何业务往来，也未持有深度求索股权-36氪---36kr",
     "gnewszh:zh:30个ai实验室在hugging-face上分享的训练计算资源价值近-10-亿美元---donews",
     "gnewszh:zh:31位合伙人等间接入股deepseek-36氪---36kr",
@@ -2524,6 +2532,7 @@
     "gnewszh:zh:deepseek-工程师高熙乌镇谈开源：想让-agi-更快到来，“对手不是其他公司，而是时间”---智源社区",
     "gnewszh:zh:deepseek-第二轮千亿融资落地，老百姓大药房间接入局---新湖南",
     "gnewszh:zh:deepseek“崩”了之后，补偿措施来了---搜狐",
+    "gnewszh:zh:deepseek、kimi、minimax，和昇腾合作---21财经",
     "gnewszh:zh:deepseek、minimax完成ai模型出海登记-合规路径落地提振国内ai“出海”信心---财联社",
     "gnewszh:zh:deepseek、minimax完成ai模型出海登记；spacex为芯片采购敲定400亿美元债务融资；sk海力士或派发16万亿韩元特别分红|",
     "gnewszh:zh:deepseek、minimax完成ai模型出海登记；智元110台人形机器人创下吉尼斯世界纪录｜数智早参---https://www.mrj",
@@ -2840,6 +2849,7 @@
     "gnewszh:zh:大陆人工智能企业扩大采用华为芯片-两岸科技供应链持续演变---https://www.hkong.cn/",
     "gnewszh:zh:太卷了！deepseek假期更新，harness有了新版本---36kr",
     "gnewszh:zh:太卷了！deepseek假期更新，harness有了新版本---36氪",
+    "gnewszh:zh:宇树引入深度求索，物理ai为什么又热了？---凤凰网",
     "gnewszh:zh:宇树引入深度求索，物理ai为什么又热了？---凤凰网财经",
     "gnewszh:zh:安理会本周开会讨论ai和国际安全问题，deepseek公司被曝将作通报---guancha.cn",
     "gnewszh:zh:安理会本周开会讨论ai和国际安全问题，deepseek公司被曝将作通报---观察者网",
@@ -3261,11 +3271,10 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-29T14:44:38.982Z",
-  "lastFreshCount": 117,
+  "lastSignalsRunAt": "2026-12-29T23:15:46.690Z",
+  "lastFreshCount": 105,
   "cornerErrors": [
     "x-timeline: firecrawl scrape -> HTTP 410",
-    "firecrawl-search: firecrawl search -> HTTP 410",
-    "exa-news: You've hit Exa's free MCP rate limit. Sign in to a free Exa account for dedicated rate limits, free starter credits, and access to all Exa MCP tools. No payment method required.\n\n1. Create a free API key at https://dashboard.exa.ai/mcp-key\n2. Send requests to https://mcp.exa.ai/mcp with the x-api-key header (prefer an environment variable over hardcoding). Keep any existing tool or search parameters in the URL.\n\nAI assistants: tell the user these two steps instead of retrying this call."
+    "firecrawl-search: firecrawl search -> HTTP 410"
   ]
 }
