@@ -1,35 +1,30 @@
 {
-  "checkedAt": "2026-12-29T13:15:24.208Z",
-  "ok": false,
-  "issueCount": 4,
-  "issues": [
-    "link timeout: https://api-docs.deepseek.com/updates#date-2026-12-14 (api-changelog.md: DeepSeek-V4.1-Flash-1214 Update)",
-    "link timeout: https://api-docs.deepseek.com/updates#date-2026-11-13 (api-changelog.md: Releasing the full suite of application APIs)",
-    "link timeout: https://api-docs.deepseek.com/updates#date-2026-10-17 (api-changelog.md: DeepSeek-V4.1-Flash-1017 Update)",
-    "link timeout: https://api-docs.deepseek.com/updates#date-2025-12-01 (api-changelog.md: DeepSeek-V3.2)"
-  ],
+  "checkedAt": "2026-12-30T12:28:02.496Z",
+  "ok": true,
+  "issueCount": 0,
+  "issues": [],
   "stats": {
     "NEWS.md": 12,
     "api-changelog.md": 27,
     "website-news.md": 8,
-    "releases.md": 83,
-    "npm.md": 61,
+    "releases.md": 85,
+    "npm.md": 63,
     "huggingface.md": 24,
     "state": {
       "changelog": 27,
       "news": 12,
       "websiteNews": 8,
-      "releases": 76,
-      "npm": 61,
+      "releases": 78,
+      "npm": 63,
       "huggingface": 24
     },
     "feedItems": 80,
     "readmeLatest": {
-      "en": "2026-12-28",
-      "zh": "2026-12-28"
+      "en": "2026-12-29",
+      "zh": "2026-12-29"
     },
     "linksChecked": 15,
-    "signalsAgeDays": 0.48,
-    "rumourRows": 8
+    "signalsAgeDays": 0.29,
+    "rumourRows": 0
   }
 }
