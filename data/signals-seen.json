@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T14:05:53.241Z",
-  "count": 3328,
+  "updatedAt": "2026-12-31T23:17:14.820Z",
+  "count": 3333,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -311,6 +311,7 @@
     "exa:rumor:https://www.orcarouter.ai/zh-CN/blog/deepseek-v5-preview-leak",
     "exa:rumor:https://www.orcarouter.ai/zh-CN/blog/dsh-0-2-v4-1-pro-leak",
     "exa:rumor:https://www.orcarouter.ai/zh-TW/blog/deepseek-3t-model-leak",
+    "exa:rumor:https://www.orcarouter.ai/zh-TW/blog/deepseek-harness-0-4-0-rc-1-new-model-leak",
     "exa:rumor:https://www.orcarouter.ai/zh-TW/blog/deepseek-v4-1-pro-release-window-leak",
     "exa:rumor:https://www.shenlannews.com/dispatch/1009713",
     "exa:rumor:https://www.sina.cn/weibo/detail/5382111398986062.html",
@@ -380,6 +381,7 @@
     "exa:secondary:https://eu.36kr.com/zh/p/4132872422811141",
     "exa:secondary:https://feng.ifeng.com/c/8yHu1ThOxqJ",
     "exa:secondary:https://field.10jqka.com.cn/20261212/c682821220.shtml",
+    "exa:secondary:https://field.10jqka.com.cn/20261227/c683305270.shtml",
     "exa:secondary:https://finance.sina.cn/stock/jdts/2026-09-29/detail-initphzx6049497.d.html?vt=4",
     "exa:secondary:https://finance.sina.com.cn/jjxw/2026-11-03/doc-inixnitq9873453.shtml",
     "exa:secondary:https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkecpyh7758025.shtml",
@@ -819,6 +821,7 @@
     "ghcommunity:weights:jklhlil01/learn-deepseek-harness",
     "ghcommunity:weights:joeseesun/qiaomu-deepseek-api",
     "ghcommunity:weights:justxor/deepseek-local-guide-ru",
+    "ghcommunity:weights:karminski/deepseek-v4.1-flash-1214-issue-pov",
     "ghcommunity:weights:knapcio/DeepSeek-V4.1-Flash-4x-DGX-Spark-TP4",
     "ghcommunity:weights:leonxger/deepseek-colab",
     "ghcommunity:weights:lestercarter59/deepseek-docker-compose-kit",
@@ -1459,6 +1462,7 @@
     "gnews:deepseek-to-raise-at-least-$12-billion-in-tencent-backed-funding---moneycontrol.",
     "gnews:deepseek-to-start-charging-chatbot-users,-pay-as-you-go,-ahead-of-ipo---the-next",
     "gnews:deepseek-tops-ai-hacking-benchmark-with-a-simulated-23-cent-breach-as-13-frontie",
+    "gnews:deepseek-trains-ai-model-using-huawei,-nvidia-chips---new-age-bd",
     "gnews:deepseek-turned-off-its-shutdown-script-in-39%-of-runs---fourweekmba",
     "gnews:deepseek-turns-creator-mode-into-a-land-grab-for-its-harness---startup-fortune",
     "gnews:deepseek-turns-its-whole-app-into-an-api-with-search,-file-reading,-voice-and-sa",
@@ -2003,6 +2007,7 @@
     "gnewszh:harness:deepseek-harness-desktop：本地大模型推理调度中枢解析---csdn",
     "gnewszh:harness:deepseek-harness-java复刻：ddd驱动的大模型集成框架---csdn",
     "gnewszh:harness:deepseek-harness-json-rpc-agent-技术实现：从协议到工程化落地---csdn",
+    "gnewszh:harness:deepseek-harness-linux-版发布：agent-操作系统与信创落地---zgeo.com.cn",
     "gnewszh:harness:deepseek-harness-releases-dau-data-for-first-time,-topping-1.5-million",
     "gnewszh:harness:deepseek-harness-v0.1.5发布：v4.1-flash模型深度适配与功能革新---baidu-ai-cloud",
     "gnewszh:harness:deepseek-harness-v0.1.5详解：四层生态与本地模型部署实践---csdn",
@@ -3331,13 +3336,10 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2026-12-31T14:05:53.241Z",
-  "lastFreshCount": 109,
+  "lastSignalsRunAt": "2026-12-31T23:17:14.819Z",
+  "lastFreshCount": 100,
   "cornerErrors": [
-    "arxiv: HTTP 429",
     "x-timeline: firecrawl scrape -> HTTP 410",
-    "firecrawl-search: firecrawl search -> HTTP 410",
-    "exa-news: You've hit Exa's free MCP rate limit. Sign in to a free Exa account for dedicated rate limits, free starter credits, and access to all Exa MCP tools. No payment method required.\n\n1. Create a free API key at https://dashboard.exa.ai/mcp-key\n2. Send requests to https://mcp.exa.ai/mcp with the x-api-key header (prefer an environment variable over hardcoding). Keep any existing tool or search parameters in the URL.\n\nAI assistants: tell the user these two steps instead of retrying this call.",
-    "exa-community: You've hit Exa's free MCP rate limit. Sign in to a free Exa account for dedicated rate limits, free starter credits, and access to all Exa MCP tools. No payment method required.\n\n1. Create a free API key at https://dashboard.exa.ai/mcp-key\n2. Send requests to https://mcp.exa.ai/mcp with the x-api-key header (prefer an environment variable over hardcoding). Keep any existing tool or search parameters in the URL.\n\nAI assistants: tell the user these two steps instead of retrying this call."
+    "firecrawl-search: firecrawl search -> HTTP 410"
   ]
 }
