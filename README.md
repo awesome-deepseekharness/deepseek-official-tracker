@@ -28,13 +28,13 @@
 
 **For:** people following DeepSeek news and Harness desktop updates · API users tracking pricing and deprecations · researchers watching model weights · developers following CLI releases and the plugin ecosystem.
 
-## 🔥 Latest — deepseek-ai/deepseek-harness release dsh-v0.4.0-rc.2 (2026-12-29)
+## 🔥 Latest — deepseek-ai/deepseek-harness release dsh-v0.4.1-alpha.2 (2027-01-01)
 
-**Prerelease / preview** · [deepseek-ai/deepseek-harness release dsh-v0.4.0-rc.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.2)
+**Prerelease / preview** · [deepseek-ai/deepseek-harness release dsh-v0.4.1-alpha.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2)
 
-v0.4.0-rc.2
+v0.4.1-alpha.2
 
-- **Harness:** 2026-12-29 · [deepseek-ai/deepseek-harness release dsh-v0.4.0-rc.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.2) · Prerelease / preview
+- **Harness:** 2027-01-01 · [deepseek-ai/deepseek-harness release dsh-v0.4.1-alpha.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2) · Prerelease / preview
 - **Latest model / API announcement:** 2026-12-25 · [Search API now supports image search](https://api-docs.deepseek.com/updates#date-2026-12-25)
 - **All official updates:** [FEED.md](FEED.md) · [GitHub releases](releases.md) · [npm](npm.md)
 - **Media, community & rumours (unverified):** [SIGNALS.md](SIGNALS.md) · [Insights](insights.md)
@@ -42,14 +42,14 @@ v0.4.0-rc.2
 <details>
 <summary>Recent official updates</summary>
 
+- **2027-01-01** [deepseek-ai/deepseek-harness release dsh-v0.4.1-alpha.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2)
+- **2027-01-01** [v0.4.1-alpha.2](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.4.1-alpha.2)
 - **2026-12-29** [deepseek-ai/deepseek-harness release dsh-v0.4.0-rc.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.2)
 - **2026-12-29** [deepseek-ai/deepseek-harness release dsh-v0.4.1-alpha.1](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1)
 - **2026-12-29** [v0.4.0-rc.2](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.4.0-rc.2)
 - **2026-12-29** [v0.4.1-alpha.1](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.4.1-alpha.1)
 - **2026-12-28** [DeepSeek Harness｜共探智能上限 (page change observed / 页面变化观测)](https://www.deepseek.com/harness/)
 - **2026-12-27** [v0.0.0-stage.1](https://www.npmjs.com/package/@deepseek-ai/dsh/v/0.0.0-stage.1)
-- **2026-12-26** [deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.2](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2)
-- **2026-12-26** [deepseek-ai/deepseek-harness release dsh-v0.4.0-alpha.3](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.3)
 </details>
 
 ## Harness desktop, release tracking and community news
