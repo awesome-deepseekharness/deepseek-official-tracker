@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T23:23:38.624Z",
-  "count": 3361,
+  "updatedAt": "2027-01-02T05:25:58.438Z",
+  "count": 3368,
   "ids": [
     "arxiv:http://arxiv.org/abs/2606.07410v1",
     "arxiv:http://arxiv.org/abs/2606.09079v3",
@@ -71,6 +71,7 @@
     "exa:community:https://dev.to/jeremytenjo/bringing-my-deepseek-harness-sessions-into-vs-code-2mfm",
     "exa:community:https://dev.to/jeremytenjo/i-put-git-next-to-the-deepseek-harness-composer-179g",
     "exa:community:https://dev.to/lucagiftzek/my-deepseek-harness-plugins-as-of-nov-26-4mej",
+    "exa:community:https://dev.to/mycute_97b39c4e34027570f9/dsh-rejected-request-recovery-stock-deepseek-harness-vs-superagent-dsh-13c4",
     "exa:community:https://dev.to/nocobase/12-open-source-tools-in-the-deepseek-harness-ecosystem-1588",
     "exa:community:https://dev.to/vladimir_beskorovainyi/deepseek-harness-on-a-mac-a-local-4b-model-fixed-my-three-bug-task-in-2-of-3-runs-1pe1",
     "exa:community:https://dev.to/vladimir_beskorovainyi/deepseek-harness-on-a-mac-a-local-4b-model-fixed-my-three-bug-task-in-2-of-3-runs-1pe1/comments",
@@ -375,6 +376,7 @@
     "exa:secondary:https://dshhot.com/daily",
     "exa:secondary:https://dshhot.com/items/lpx0z637yezllda6g6upo2ev2",
     "exa:secondary:https://dshhot.com/items/p4vq0zxzfuu4eny494oqosso1",
+    "exa:secondary:https://dshhot.com/monthly/2026-12",
     "exa:secondary:https://dshpluginhub.ai/en/news",
     "exa:secondary:https://dshpluginhub.ai/en/news/dsh-releases",
     "exa:secondary:https://dshpluginhub.ai/zh/news/dsh-releases",
@@ -875,6 +877,7 @@
     "gnews:\"companies-related-to-alice-huang-made-secret-investments-in-deepseek\"---news.sb",
     "gnews:'better-than-deepseek':-xiaomi's-mimo-v2.6-pro-debuts-as-the-top-open-weights-mo",
     "gnews:10-emerging-ai-companies-to-watch-in-2027,-from-deepseek's-$15-billion-war-chest",
+    "gnews:10-rising-chinese-ai-companies-to-watch-in-2027:-deepseek,-moonshot,-unitree-rob",
     "gnews:16-ai-models-in-one-month:-deepseek,-chinese-ai-firms-step-up-launch-race-despit",
     "gnews:22x-faster-than-deepseek-style-sparse-attention-at-10-million-tokens-level---eu.",
     "gnews:3-ai-infrastructure-stocks-for-data-center-demand-after-deepseek-shock---simply-",
@@ -2066,6 +2069,7 @@
     "gnewszh:harness:deepseek-harness-开源解读：把-agent-做成零件而不是成品---积墨-ai",
     "gnewszh:harness:deepseek-harness-打不开与请求失败的分层排查指南---csdn",
     "gnewszh:harness:deepseek-harness-插件接入生视频：异步轮询与-windows-沙箱工程实践（v0.2.4）---腾讯云",
+    "gnewszh:harness:deepseek-harness-插件精选：从原理到配置的实用指南---csdn",
     "gnewszh:harness:deepseek-harness-文件变更审批：防止评测数据被静默污染---csdn",
     "gnewszh:harness:deepseek-harness-日活-154-万，官方开始给插件作者发-token：agent-生态要靠开发者了---infoq-中文",
     "gnewszh:harness:deepseek-harness-日活-154-万，官方开始给插件作者发-token：agent-生态要靠开发者了---infoq.cn",
@@ -2546,6 +2550,7 @@
     "gnewszh:harness:计算机行业周报：deepseek开源super-agent架构，agent迈向“常驻系统”形态_行业研究_研报---证券之星",
     "gnewszh:harness:计算机行业点评报告：deepseek更新v4.1-flash，模型性价比再提升_行业研究_研报---证券之星",
     "gnewszh:harness:豆包工作接入对手模型，字节打的是什么牌？---风闻",
+    "gnewszh:harness:超算互联网框架deepseek-harness：构建下一代智能计算生态---baidu-ai-cloud",
     "gnewszh:harness:这妹子拉了梁文锋一把---新浪财经_金融信息服务商",
     "gnewszh:harness:这妹子拉了梁文锋一把---驱动之家",
     "gnewszh:harness:部署deepseek到本地，报api错误，如何解决？---电子工程专辑ee-times-china",
@@ -2641,6 +2646,7 @@
     "gnewszh:zh:deepseek关联公司经营范围变更---36kr",
     "gnewszh:zh:deepseek关联公司经营范围变更---caiwennews.com",
     "gnewszh:zh:deepseek关联公司经营范围变更---www.36kr.com",
+    "gnewszh:zh:deepseek关联公司经营范围变更---大河财立方",
     "gnewszh:zh:deepseek关联公司经营范围变更_商业资讯---证券之星",
     "gnewszh:zh:deepseek再投一家机器人公司，大模型厂商集体盯上具身智能---财联社",
     "gnewszh:zh:deepseek再次出现大规模宕机-服务稳定性会影响冲刺ipo吗？---搜狐",
@@ -2892,6 +2898,7 @@
     "gnewszh:zh:入局-deepseek-千亿融资，海伟股份设立智算公司探索材料与算力协同_行业新闻_财经---证券之星",
     "gnewszh:zh:全球开源大战，有多少ai打回原形？---36kr",
     "gnewszh:zh:全球最受欢迎的开源模型，为什么都来自中国？---世界互联网大会",
+    "gnewszh:zh:公告精选：航锦科技与深度求索无任何业务往来；璞泰来拟合计105.8亿元投建四个项目---东方财富",
     "gnewszh:zh:再现“深度求索冲击”……高性价比中国模型份额超过美国三家公司总和|-东亚日报---동아일보",
     "gnewszh:zh:冲上热搜！deepseek大规模服务异常，记者拨打官方电话无法接通---东方财富",
     "gnewszh:zh:出资超95亿元！至少9家券商参投deepseek---华尔街见闻",
@@ -3364,11 +3371,11 @@
     "x:2116858406627922305",
     "x:2117261337877455247"
   ],
-  "lastSignalsRunAt": "2027-01-01T23:23:38.623Z",
-  "lastFreshCount": 109,
+  "lastSignalsRunAt": "2027-01-02T05:25:58.437Z",
+  "lastFreshCount": 102,
   "cornerErrors": [
     "cn-tech-media: no DeepSeek items in Chinese tech RSS",
-    "x-timeline: firecrawl scrape -> HTTP 403",
-    "firecrawl-search: firecrawl search -> HTTP 403"
+    "x-timeline: firecrawl scrape -> HTTP 410",
+    "firecrawl-search: firecrawl search -> HTTP 410"
   ]
 }
